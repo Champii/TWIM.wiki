@@ -1,1 +1,1 @@
-[Resources](test)
+[Resources](https://github.com/Champii/TWIM/wiki/Resources)
